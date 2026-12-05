@@ -9,6 +9,7 @@
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 [![Context7](https://img.shields.io/badge/Context7-docs-18181B?style=flat-square)](https://context7.com/ysskrishna/markdown-convert-mcp)
 [![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-ask-18181B?style=flat-square)](https://deepwiki.com/ysskrishna/markdown-convert-mcp)
+[![markdown-convert-mcp MCP server](https://glama.ai/mcp/servers/ysskrishna/markdown-convert-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ysskrishna/markdown-convert-mcp)
 
 Convert Markdown to Slack, Microsoft Teams, Jira, and plain text with an MCP server. Supports CommonMark and GitHub-Flavored Markdown (GFM) and provides platform-specific formatting for AI agents, LLMs, and automation workflows.
 
